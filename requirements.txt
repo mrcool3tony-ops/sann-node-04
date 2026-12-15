@@ -1,0 +1,6 @@
+flask
+gunicorn
+requests
+meshtastic
+pypubsub
+flask-cors
