@@ -27,7 +27,7 @@ def get_sann_logs():
     })
 
 # Security: Commercial API Key protection
-COMMERCIAL_API_KEY = os.environ.get("SANN_API_KEY", "SANN-ANTIPOLO-PRO-2046")
+COMMERCIAL_API_KEY = os.environ.get("SANN_API_KEY", "SANN-ANTIPOLO-PRO-2026")
 
 # Payment Gateway Links (Separated ID so copy-paste never cuts the URL)
 PAYPAL_PRO_ID = "6K5V3E79SQEFQ"
